@@ -370,8 +370,14 @@ a:hover {
 	/*border-top: 1px solid #003399;*/
 }
 
-  td {
-    background-color: #f0f0f0;
-    padding: 8px;
-    text-align: center;
+td.m {
+	border-left-style:none; 
+	border-left-width:medium; 
+	border-right-style:none; 
+	border-right-width:medium; 
+	border-top-style:solid; 
+	border-top-width:1px; 
+	border-bottom-style:solid; 
+	border-bottom-width:0px; 
+	text-align:right"
   }

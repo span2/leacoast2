@@ -69,15 +69,13 @@ for (i=0;i<iLink;i++) {
 
 //-->
 </script>
-
-
-          <tr bgcolor="#FFCF9C" class="label1">
-            <td class="label1" style="text-align:left">
-              <b>Links</b></td>
-  </tr>
-          <tr>
-            <td style="border-left-style:none; border-left-width:medium; border-right-style:none; border-right-width:medium; border-top-style:solid; border-top-width:1px; border-bottom-style:solid; border-bottom-width:0px; text-align:right"> <a href="http://www.research.plymouth.ac.uk/cerg/">Plymouth Team </a> </td>
-          </tr>
+    <tr bgcolor="#FFCF9C" class="label1">
+        <td class="label1" style="text-align:left">
+	        <b>Links</b></td>
+ 	 </tr>
+     <tr>
+         <td class="m"> <a href="http://www.research.plymouth.ac.uk/cerg/">Plymouth Team </a> </td>
+     </tr>
           <tr>
             <td style="border-left-style:none; border-left-width:medium; border-right-style:none; border-right-width:medium; border-top-style:solid; border-top-width:1px; border-bottom-style:solid; border-bottom-width:0px; text-align:right"> <a target="_blank" href="http://www.uea.ac.uk/env/coastal/index">UEA Team</a></td>
           </tr>
@@ -243,9 +241,9 @@ baseN="http://www.research.plym.ac.uk/cerg/leacoast2/"
 document.write('<ul>');
 for (i=0;i<iLink;i++) {
  	if (docName.indexOf(sLink[i][0])<0) {
-	  document.write('<li><a href="'+dirN+sLink[i][0]+'.htm">'+ sLink[i][1] +'</a> <img src="'+docName.substring(0,docName.indexOf(dirN))+baseN+'/images/key1.gif" alt="for Partners only - password required" width="18" height="10"> </li>')}
+	  document.write('<li><a href="'+dirN+sLink[i][0]+'.htm">'+ sLink[i][1] +'</a> <img src="'+docName.substring(0,docName.indexOf(dirN))+baseN+'./images/key1.gif" alt="for Partners only - password required" width="18" height="10"> </li>')}
 	else {
-	  document.write('<li><strong>'+sLink[i][1]+'</strong> <img src="'+docName.substring(0,docName.indexOf(dirN))+baseN+'/images/key1.gif" alt="for Partners only - password required" width="18" height="10"> </li>')}
+	  document.write('<li><strong>'+sLink[i][1]+'</strong> <img src="'+docName.substring(0,docName.indexOf(dirN))+baseN+'./images/key1.gif" alt="for Partners only - password required" width="18" height="10"> </li>')}
 };
 document.write('</ul>');
 //-->
