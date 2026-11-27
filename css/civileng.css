@@ -370,3 +370,7 @@ a:hover {
 	border-bottom: 1px solid #ffffff;
 	/*border-top: 1px solid #003399;*/
 }
+
+td:nth-child(odd) { background-color: #eee; }          /* odd columns */
+td:nth-child(even) { background-color: #ddd; }         /* even columns */
+tr:nth-child(even) { background-color: #f9f9f9; }     	/* even rows */
