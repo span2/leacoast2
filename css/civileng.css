@@ -13,18 +13,6 @@ a:hover {
 	text-decoration: underline;
 }
 
-.lead-semic {
-	align: left 
-	valign: top 
-	border-left-width: 1px; 
-	border-right-width: 1px; 
-	border-top-width: 1px; 
-	border-bottom-style: solid; 
-	border-bottom-width: 0px" 
-	bordercolor: #FF6633 url('./images/index.2.jpg') no-repeat right top;
-	width="24">
-	width="26"
-
 .tabh {
 	border-left:1px solid #FFFFFF; border-right:1px solid #FFFFFF; font-size: 100%;
 	color: #000000;
