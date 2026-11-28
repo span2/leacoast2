@@ -17,6 +17,7 @@ a:hover {
 	border-left:1px solid #FFFFFF; border-right:1px solid #FFFFFF; font-size: 100%;
 	color: #000000;
 	background: #CCFFFF url('./images/corner_bottom_leftS.gif') no-repeat right top;
+	font-family: Verdana, Arial, Helvetica, sans-serif;	
 	clear: both;
 	position: relative;
 	z-index: 10;
