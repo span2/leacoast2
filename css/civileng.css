@@ -12,7 +12,19 @@ a:hover {
 	color:#CC0000;
 	text-decoration: underline;
 }
- 
+
+.lead-semic {
+	align: left 
+	valign: top 
+	border-left-width: 1px; 
+	border-right-width: 1px; 
+	border-top-width: 1px; 
+	border-bottom-style: solid; 
+	border-bottom-width: 0px" 
+	bordercolor: #FF6633 url('./images/index.2.jpg') no-repeat right top;
+	width="24">
+	width="26"
+
 .tabh {
 	border-left:1px solid #FFFFFF; border-right:1px solid #FFFFFF; font-size: 100%;
 	color: #000000;
@@ -62,6 +74,7 @@ a:hover {
 	border-left-color: #FFFFFF;
 	font-weight: bold;
 	text-align: center;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
 }
 
 .tabt {
@@ -94,6 +107,7 @@ a:hover {
 	border-bottom-color: #FFFFFF;
 	border-left-color: #FFFFFF;
 	right: auto;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
 }
 .label1 {
 	font-size: 11;
@@ -148,7 +162,6 @@ a:hover {
 }
 
 .submenu {
-
 	font-size: 90%;
 	color: #000000;
 	background: no-repeat right top;
