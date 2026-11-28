@@ -16,7 +16,7 @@ a:hover {
 .tabh {
 	border-left:1px solid #FFFFFF; border-right:1px solid #FFFFFF; font-size: 100%;
 	color: #000000;
-	background: #CCFFFF url('../images/corner_bottom_leftS.gif') no-repeat right top;
+	background: #CCFFFF url('./images/corner_bottom_leftS.gif') no-repeat right top;
 	clear: both;
 	position: relative;
 	z-index: 10;
@@ -38,7 +38,7 @@ a:hover {
 .tabc {
 	font-size: 100%;
 	color: #CCFFCC;
-	background: #FF6633 url("../images/corner_bottom_leftS.gif") no-repeat right top;
+	background: #FF6633 url("./images/corner_bottom_leftS.gif") no-repeat right top;
 	clear: both;
 	position: relative;
 	z-index: 10;
@@ -130,7 +130,7 @@ a:hover {
 .menu {
 	font-size: 100%;
 	color: #000000;
-	background: #FFCC99 url("../../images/corner_bottom_leftS.gif") no-repeat right top;
+	background: #FFCC99 url("./images/corner_bottom_leftS.gif") no-repeat right top;
 	clear: both;
 	position: static;
 	z-index: auto;
